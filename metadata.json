@@ -1,0 +1,5 @@
+{
+  "name": "User Story Library AI",
+  "description": "A SaaS platform for Business Analysts to manage and generate user stories. It serves as a central library where analysts can find, create, and reuse stories, with an AI-powered assistant to generate new stories based on business context.",
+  "requestFramePermissions": []
+}
